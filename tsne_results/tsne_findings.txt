@@ -1,0 +1,26 @@
+
+t-SNE PROJECT RESULTS
+========================================
+
+Total available students: 100
+Students included in embedding: 100
+
+Original dimensions: 8
+Reduced dimensions: 2
+
+Baseline perplexity: 30
+Selected perplexity: 30
+Selected learning rate: 200.0
+
+Baseline trustworthiness: 0.9816
+Selected trustworthiness: 0.9820
+
+PCA trustworthiness: 0.9752
+
+PCA neighborhood overlap: 0.6199
+t-SNE neighborhood overlap: 0.6407
+
+Neighborhood stability: 0.8474
+
+Exploratory cluster count: 2
+Silhouette score: 0.3687
