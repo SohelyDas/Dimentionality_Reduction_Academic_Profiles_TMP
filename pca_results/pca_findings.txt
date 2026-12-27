@@ -1,0 +1,21 @@
+
+PCA PROJECT RESULTS
+========================================
+
+Total students analyzed: 100
+Original academic features: 8
+Missing values imputed: 0
+
+Selected PCA components: 3
+
+Retained variance: 96.00%
+Dimensionality reduction: 62.50%
+
+Two-component explained variance:
+87.79%
+
+Three-component explained variance:
+96.00%
+
+PCA 2D trustworthiness:
+0.9752
